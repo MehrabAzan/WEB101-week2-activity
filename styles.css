@@ -1,0 +1,21 @@
+/* Add CSS styles for your web site here and use them in index.html. */
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: lightblue;
+}
+
+h3 {
+    font-size: medium;
+}
+
+.green {
+  color: green;
+}
+
+#aboutWeek {
+  font-style: italic;
+}
